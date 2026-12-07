@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self' https://unpkg.com https://cdnjs.cloudflare.com; script-src 'self' 'unsafe-inline' https://unpkg.com https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline'; connect-src 'self' ws://localhost:9001 http://localhost:3000 https://webmessenger-nine.vercel.app https://webmessager-backend.onrender.com wss://38252c9da2304460b2201e73eeae4fac.s1.eu.hivemq.cloud:8884;"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebMessenger</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="icons/favicon-32x32.png" type="image/png" />
+    <meta name="theme-color" content="#7c3aed" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Messenger" />
+    <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script>
+      if ("serviceWorker" in navigator) {
+        // ./ garantiert, dass er im exakt selben Ordner wie diese index.html sucht
+        navigator.serviceWorker
+          .register("./service-worker.js")
+          .then(() => console.log("[SW] Service Worker registriert!"))
+          .catch((err) => console.error("[SW] Fehler:", err));
+      }
+    </script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.2.0/crypto-js.min.js"></script>
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
