@@ -1,0 +1,30 @@
+name: ✨ Feature vorschlagen
+description: Idee für eine neue Funktion oder Verbesserung
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Welches Problem soll gelöst werden?
+    validations:
+      required: true
+  - type: textarea
+    id: loesung
+    attributes:
+      label: Vorgeschlagene Lösung
+    validations:
+      required: true
+  - type: textarea
+    id: alternativen
+    attributes:
+      label: Alternativen
+  - type: dropdown
+    id: bereich
+    attributes:
+      label: Bereich
+      options:
+        - Frontend / UI
+        - Backend / API
+        - MQTT / Echtzeit
+        - Sicherheit
+        - Sonstiges
