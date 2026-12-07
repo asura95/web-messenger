@@ -4,7 +4,7 @@
 
 Bitte melde Sicherheitsprobleme **nicht** als öffentliches Issue, sondern vertraulich über
 [GitHub Security Advisories](https://github.com/asura95/web-messenger/security/advisories/new)
-oder direkt an die Projektleitung ([@asura95](https://github.com/asura95)).
+oder direkt an Ismail ([@asura95](https://github.com/asura95)) als Projektleitung.
 
 Hilfreich sind: betroffene Komponente, Schritte zum Reproduzieren und mögliche Auswirkungen.
 Wir melden uns so schnell wie möglich zurück.

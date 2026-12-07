@@ -262,10 +262,10 @@ Mehr dazu in [`SECURITY.md`](SECURITY.md).
 
 ## 👥 Team
 
-| Person                                    | Rolle                    | Verantwortung                                                                |
-| ----------------------------------------- | ------------------------ | ---------------------------------------------------------------------------- |
-| [**asura95**](https://github.com/asura95) | Projektleitung & Backend | Planung, Architektur, REST-API, MQTT-Bridge, Datenbankmodell, Deployment, CI |
-| **Anas**                                  | Frontend & Design        | Benutzeroberfläche, UI/UX-Design, PWA, responsives Layout                    |
+| Person                                                    | Rolle                    | Verantwortung                                                                |
+| --------------------------------------------------------- | ------------------------ | ---------------------------------------------------------------------------- |
+| **Ismail** · [@asura95](https://github.com/asura95)       | Projektleitung & Backend | Planung, Architektur, REST-API, MQTT-Bridge, Datenbankmodell, Deployment, CI |
+| **Anas** · [@AnasAlhealy](https://github.com/AnasAlhealy) | Frontend & Design        | Benutzeroberfläche, UI/UX-Design, PWA, responsives Layout                    |
 
 ## 📄 Lizenz
 

@@ -1,15 +1,13 @@
 # Verantwortlichkeiten im Projekt – Reviews werden automatisch angefragt.
 # Syntax: <Pfad> <GitHub-Benutzer>
 
-# Standard: Projektleitung
+# Standard: Projektleitung (Ismail)
 *               @asura95
 
-# Backend, Infrastruktur & CI (Projektleitung / Backend)
+# Backend, Infrastruktur & CI (Ismail – Projektleitung / Backend)
 /backend/       @asura95
 /.github/       @asura95
 /docker-compose.yml @asura95
 
 # Frontend & Design (Anas)
-# TODO: GitHub-Benutzernamen von Anas eintragen, z. B.:
-# /frontend/    @anas-github-name
-/frontend/      @asura95
+/frontend/      @AnasAlhealy @asura95

@@ -19,7 +19,7 @@ Aussehen, Religion oder sonstigen persönlichen Merkmalen.
 
 ## Durchsetzung
 
-Verstöße können an die Projektleitung ([@asura95](https://github.com/asura95)) gemeldet werden.
+Verstöße können an Ismail ([@asura95](https://github.com/asura95)) als Projektleitung gemeldet werden.
 Alle Meldungen werden vertraulich behandelt. Die Projektleitung kann Beiträge entfernen und
 Personen vorübergehend oder dauerhaft vom Projekt ausschließen.
 
