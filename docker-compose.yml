@@ -1,0 +1,61 @@
+# Lokale Entwicklungsumgebung: startet den kompletten Stack mit
+#   docker compose up --build
+#
+#   Frontend  → http://localhost:8080
+#   Backend   → http://localhost:3000/api/health
+#   MQTT      → mqtt://localhost:1883 (TCP) · ws://localhost:9001 (WebSocket)
+#   MongoDB   → mongodb://localhost:27017
+
+services:
+  mqtt:
+    image: eclipse-mosquitto:2
+    ports:
+      - "1883:1883"
+      - "9001:9001"
+    volumes:
+      - ./backend/mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+    restart: unless-stopped
+
+  mongodb:
+    image: mongo:7
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  backend:
+    build: ./backend
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: 3000
+      MONGO_URI: mongodb://mongodb:27017/chat_app_db
+      MQTT_BROKER_URL: mqtt://mqtt:1883
+      JWT_SECRET: ${JWT_SECRET:-nur-fuer-lokale-entwicklung-aendern}
+      CORS_ORIGINS: http://localhost:8080
+      TRUST_PROXY: 0
+    depends_on:
+      mongodb:
+        condition: service_healthy
+      mqtt:
+        condition: service_started
+    restart: unless-stopped
+
+  frontend:
+    image: nginx:alpine
+    ports:
+      - "8080:80"
+    volumes:
+      - ./frontend:/usr/share/nginx/html:ro
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  mongo_data:
