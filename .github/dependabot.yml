@@ -32,5 +32,9 @@ updates:
     directory: /backend
     schedule:
       interval: monthly
+    ignore:
+      # Node-Major-Versionen (LTS-Wechsel) bewusst manuell aktualisieren
+      - dependency-name: node
+        update-types: ["version-update:semver-major"]
     commit-message:
       prefix: "chore(docker)"
