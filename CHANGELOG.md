@@ -10,7 +10,7 @@ Erste veröffentlichte Version im neuen Repository.
 ### Hinzugefügt
 
 - Projektdokumentation: README, Architektur, API-Referenz, Mitwirkungsregeln, Sicherheitsrichtlinie
-- GitHub Actions: Lint, Formatprüfung, Tests auf Node 20/22, Docker-Build, CodeQL, Dependabot
+- GitHub Actions: Lint, Formatprüfung, Tests auf Node 20/22, Docker-Build, Dependabot
 - Issue- und Pull-Request-Vorlagen, CODEOWNERS
 - Backend-Tests (Node.js Test Runner + Supertest) für Rechte, Validierung, Auth und MQTT-Parsing
 - Docker-Image für das Backend und vollständiger lokaler Stack per `docker compose up`

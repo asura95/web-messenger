@@ -24,7 +24,7 @@ Sicherheitsupdates gibt es nur für den aktuellen Stand des `main`-Branches.
 | Autorisierung     | Mitgliedschafts- und Rangprüfung serverseitig für jede Chat-Aktion            |
 | Eingaben          | Validierung von IDs und Feldern, Escaping von Suchbegriffen (Regex-Injection) |
 | MQTT-Bridge       | Nur aktive, nicht gemutete Mitglieder werden gespeichert                      |
-| Lieferkette       | Dependabot, `npm audit` in der CI, CodeQL-Analyse                             |
+| Lieferkette       | Dependabot, `npm audit` in der CI                                             |
 
 ## Bekannte Einschränkungen
 

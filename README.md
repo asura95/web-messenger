@@ -5,7 +5,6 @@
 **Echtzeit-Messenger mit Privat- und Gruppenchats, Rollenverwaltung und installierbarer PWA**
 
 [![CI](https://github.com/asura95/web-messenger/actions/workflows/ci.yml/badge.svg)](https://github.com/asura95/web-messenger/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/asura95/web-messenger/actions/workflows/codeql.yml/badge.svg)](https://github.com/asura95/web-messenger/actions/workflows/codeql.yml)
 ![Node.js](https://img.shields.io/badge/Node.js-%3E%3D20.19-339933?logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-5-000000?logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Mongoose-47A248?logo=mongodb&logoColor=white)
@@ -74,7 +73,7 @@ Smartphone und Desktop installieren lässt.
 | **Backend**   | Node.js, Express 5, Mongoose, MQTT.js, JSON Web Tokens, bcrypt, Helmet         |
 | **Datenbank** | MongoDB                                                                        |
 | **Messaging** | MQTT – lokal Eclipse Mosquitto, in Produktion HiveMQ Cloud                     |
-| **DevOps**    | Docker & Docker Compose, GitHub Actions (CI, CodeQL), Dependabot               |
+| **DevOps**    | Docker & Docker Compose, GitHub Actions (CI), Dependabot                       |
 | **Qualität**  | ESLint, Prettier, Node.js Test Runner, Supertest                               |
 
 ## 🏗️ Architektur
@@ -185,7 +184,7 @@ Bei jedem Push und Pull Request läuft die **GitHub-Actions-Pipeline**:
 ```
 Lint & Format ─┐
                ├─► Docker Build (Image + Compose-Validierung)
-Tests (Node 20/22) ─┘        + CodeQL-Sicherheitsanalyse · Dependabot
+Tests (Node 20/22) ─┘        + npm audit · Dependabot
 ```
 
 ## 📁 Projektstruktur
@@ -239,7 +238,7 @@ Umgesetzt:
 - **Rate-Limiting** für Login und Registrierung, **Helmet**-Security-Header, CORS-Whitelist
 - Serverseitige **Mitgliedschafts- und Rechteprüfung** für alle Chat-Endpunkte und eingehende MQTT-Nachrichten
 - Regex-Injection in der Suche verhindert, Eingaben werden validiert, interne Fehler werden nicht ausgeliefert
-- CodeQL-Analyse und Dependabot im Repository
+- Dependabot und `npm audit` halten die Abhängigkeiten aktuell und sicher
 
 Als Lernprojekt hat WebMessenger bewusst noch Grenzen, die wir transparent machen:
 
